@@ -16,6 +16,7 @@ defaults write -g com.apple.keyboard.fnState -bool true            # Function ke
 defaults write com.apple.dock autohide -bool true                 # Autohide dock
 defaults write com.apple.dock tilesize -int 30                    # Adjust dock icon size
 defaults write com.apple.dock show-recents -bool false            # Disable recent apps showing
+defaults write com.apple.dock appswitcher-dock-display -bool true # Show Command-Tab on the Dock's display
 defaults write com.apple.dock minimize-to-application -bool false # Don't minimize to application
 defaults write com.apple.dock persistent-apps -array              # Remove persistent apps
 defaults write com.apple.dock persistent-others -array            # Remove persistent others
