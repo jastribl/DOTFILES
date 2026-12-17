@@ -1,5 +1,5 @@
 (
-    "~justinstribling/go",
-    "~justinstribling/Library/Application Support/Spotify/PersistentCache",
-    "~justinstribling/Downloads"
+    "/Users/justinstribling/go/bin",
+    "/Users/justinstribling/go/pkg",
+    "/Users/justinstribling/Library/Application Support/Spotify/PersistentCache"
 )
